@@ -46,7 +46,8 @@ In this use case a modified Bell System 702BM (Princess) dial telephone is conne
     - [Princess Transformers and Parts](https://www.ericofon.com/catalog/parts/princess.htm)
 - 2 Position PCB Terminal Block
   - https://a.co/d/4GGZHqM
-- 2 1K ohm Resistors
+- 2 1K ohm resistors
+- 1 330 ohm resistor
 - Male Dupont jumper wires
 - Female Dupont jumper wires
 - Heat shrink tubing
