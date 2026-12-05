@@ -179,7 +179,7 @@ Steps:
   - Connect the female Dupont connector black wire (audio ground) from the 3.5mm plug Harness to the to the Audio input- terminal.
 - On the Raspberry Pi:
   - ![IMG_0727](https://github.com/user-attachments/assets/87a4fbe7-0be0-4876-9759-4b6f276b83ad)
-  - Connect the female Dupont connector yellow wire (power) from the RJ12 Harness to a 5V power pin (I used pin 2).
+  - Connect the female Dupont connector yellow wire (power) from the RJ12 Harness to a 3.3V power pin (I used pin 1).
   - Connect the female Dupont connector blue wire (signal) from the RJ12 Harness to GPIO 16 (Pin 36).
   - Connect the 3.5mm plug Harness to either:
     - A 3.5mm plug on older Pis.
